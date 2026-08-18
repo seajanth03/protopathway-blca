@@ -1,0 +1,219 @@
+{
+  "study": "ProtoPathway on TCGA-BLCA",
+  "protocol": "Applies to the arms stored in this file only, all of which are superseded. 5-fold cross-validation on the shipped predefined splits (train/val only, no held-out test). 359 patients. seed=42, learning rate 1e-5, max 40 epochs, patience 10. Every arm here shares the same WSI features, the same fold membership and the same hyperparameters; only the stated variable changes.",
+  "caveat": "The splits are pure CV, so the checkpoint is selected on the same fold it is scored on. Every C-index here, including the published 0.645, is therefore optimistically biased. This is the SurvPath convention inherited from the original repo, not a defect introduced by this study, but it must be stated in the write-up.",
+  "last_updated": "2026-07-27",
+  "arms": {
+    "published_ckpt_OS": {
+      "label": "published checkpoints (cross-check)",
+      "endpoint": "OS",
+      "folds": [
+        0.621842,
+        0.718808,
+        0.68308,
+        0.531609,
+        0.670161
+      ],
+      "note": "downloaded checkpoints, evaluated not retrained. Used only to confirm the setup reproduces."
+    },
+    "full_OS": {
+      "label": "full model (genes + image), Reactome",
+      "endpoint": "OS",
+      "folds": [
+        0.607172,
+        0.756673,
+        0.666965,
+        0.511494,
+        0.643548
+      ],
+      "note": "the baseline every other arm is compared against"
+    },
+    "kegg_medicus_OS": {
+      "label": "full model, KEGG-medicus",
+      "endpoint": "OS",
+      "folds": [
+        0.603097,
+        0.75419,
+        0.66786,
+        0.519397,
+        0.671774
+      ],
+      "note": "size-matched to Reactome, the fair pathway-source comparison"
+    },
+    "kegg_legacy_OS": {
+      "label": "full model, KEGG-legacy",
+      "endpoint": "OS",
+      "folds": [
+        0.599022,
+        0.772812,
+        0.66607,
+        0.485632,
+        0.669355
+      ],
+      "note": "much smaller graph, sensitivity check"
+    },
+    "wsi_only_OS": {
+      "label": "image only",
+      "endpoint": "OS",
+      "folds": [
+        0.620212,
+        0.692737,
+        0.644584,
+        0.54023,
+        0.666935
+      ],
+      "note": "gene branch and the cross-attention fusion both removed"
+    },
+    "gene_only_OS": {
+      "label": "genes only",
+      "endpoint": "OS",
+      "folds": [
+        0.537897,
+        0.441962,
+        0.606088,
+        0.632902,
+        0.517742
+      ],
+      "note": "folds 2 and 4 peaked at epoch 1 and early-stopped, so this arm may be under-trained at the shared learning rate"
+    },
+    "shuffled_OS": {
+      "label": "shuffled genes (control)",
+      "endpoint": "OS",
+      "folds": [
+        0.6104,
+        0.7219,
+        0.6679,
+        0.5014,
+        0.6218
+      ],
+      "note": "full architecture, expression matrix permuted across patients (seed 1234). Marginals preserved; only the gene-to-patient link is broken."
+    },
+    "full_DSS": {
+      "label": "full model, disease-specific survival",
+      "endpoint": "DSS",
+      "folds": [
+        0.6731,
+        0.6354,
+        0.6824,
+        0.5099,
+        0.7137
+      ],
+      "note": "113 events instead of 156"
+    },
+    "full_PFI": {
+      "label": "full model, progression-free interval",
+      "endpoint": "PFI",
+      "folds": [
+        0.6753,
+        0.6374,
+        0.6466,
+        0.558,
+        0.5792
+      ],
+      "note": "158 events"
+    },
+    "wsi_only_DSS": {
+      "label": "wsi only dss",
+      "endpoint": "DSS",
+      "folds": [
+        0.649038,
+        0.601547,
+        0.635246,
+        0.585458,
+        0.686331
+      ],
+      "source": "C:\\Users\\gonli\\pp\\wsi_only_dss\\protopath_wsi_TCGA-BLCA_P16_lr_gene0.0001_lr_wsi0.0001_l21e-05_dr_gene0.25_dr_fusion0.25_hd128_tau0.1_s42_20260727_014854\\summary.json",
+      "run_timestamp": "2026-07-27T01:48:54",
+      "config": "C:\\Users\\gonli\\pp\\wsi_only_dss\\protopath_wsi_TCGA-BLCA_P16_lr_gene0.0001_lr_wsi0.0001_l21e-05_dr_gene0.25_dr_fusion0.25_hd128_tau0.1_s42_20260727_014854\\config.yaml",
+      "auto_discovered": true
+    }
+  },
+  "graph_sizes": {
+    "full_OS": {
+      "pathways": 662,
+      "genes": 4574,
+      "edges": 17275
+    },
+    "kegg_medicus_OS": {
+      "pathways": 628,
+      "genes": 1566,
+      "edges": 6248
+    },
+    "kegg_legacy_OS": {
+      "pathways": 180,
+      "genes": 2564,
+      "edges": 7126
+    }
+  },
+  "parameters": {
+    "full_OS": 479687,
+    "wsi_only_OS": 229957,
+    "gene_only_OS": 174917,
+    "shuffled_OS": 479687
+  },
+  "parameter_budget": [
+    {
+      "component": "WSI branch (16x1536 prototype bank + 1536->128 reducer + gate)",
+      "parameters": 221441,
+      "share_pct": 46.2
+    },
+    {
+      "component": "gene branch (GATv2 stack + gate)",
+      "parameters": 166401,
+      "share_pct": 34.7
+    },
+    {
+      "component": "cross-attention fusion",
+      "parameters": 91585,
+      "share_pct": 19.1
+    },
+    {
+      "component": "survival head",
+      "parameters": 260,
+      "share_pct": 0.1
+    },
+    {
+      "component": "TOTAL (full model)",
+      "parameters": 479687,
+      "share_pct": 100.0
+    }
+  ],
+  "fold_meta": [
+    {
+      "fold": 0,
+      "n_patients": 70,
+      "n_events": 28,
+      "event_rate": 0.4
+    },
+    {
+      "fold": 1,
+      "n_patients": 72,
+      "n_events": 38,
+      "event_rate": 0.5278
+    },
+    {
+      "fold": 2,
+      "n_patients": 75,
+      "n_events": 27,
+      "event_rate": 0.36
+    },
+    {
+      "fold": 3,
+      "n_patients": 71,
+      "n_events": 35,
+      "event_rate": 0.493
+    },
+    {
+      "fold": 4,
+      "n_patients": 71,
+      "n_events": 28,
+      "event_rate": 0.3944
+    }
+  ],
+  "endpoint_events": {
+    "OS": 156,
+    "DSS": 113,
+    "PFI": 158
+  },
+  "protocol_current": "5-fold cross-validation on the shipped predefined splits (train/val only, no held-out test). 359 patients. seed=42, learning rate 1e-4, weight decay 1e-5, dropout 0.5, four attention heads in the gene encoder and the fusion module, max 100 epochs. Early stopping on validation concordance index with patience 50 for biocarta, c1_positional and s25_paper_geneonly, and patience 20 for arms run after 2026-08-10; the measured effect of that change is 0.0044 on one arm and zero on the others, against a run-to-run variation of 0.020. Every arm shares the same WSI features and the same fold membership; only the stated variable changes."
+}

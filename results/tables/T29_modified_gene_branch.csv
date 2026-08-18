@@ -1,0 +1,5 @@
+contrast,arm_a_mean,arm_b_mean,difference,ci95_lo,ci95_hi,mde_80pct,p_paired,resolvable,note
+"Curated - random control, modified encoder",0.6639,0.6612,+0.0027,-0.0118,+0.0172,0.0194,0.631,no,does the vocabulary matter once the pathway space has rank ~22?
+"Curated - random control, published encoder",0.6554,0.6611,-0.0057,-0.0501,+0.0386,0.0594,0.738,no,"the same question at rank ~1, for reference"
+"Modified - published encoder, Reactome",0.6639,0.6554,+0.0085,-0.0147,+0.0318,0.0311,0.366,no,MODIFIED ARCHITECTURE: effect of the learned gene embedding
+"Modified - published encoder, random sets",0.6612,0.6611,+0.0001,-0.0468,+0.0470,0.0627,0.995,no,"MODIFIED ARCHITECTURE: same change, control vocabulary"

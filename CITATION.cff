@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: If you use this code or these results, please cite the dissertation.
+title: >-
+  Modality Contributions and Pathway Curation in ProtoPathway Survival Modelling
+  for Bladder Cancer
+authors:
+  - family-names: Seajanth
+type: software
+license: MIT
+date-released: 2026-08-17
+abstract: >-
+  Code and derived results for an MSc Bioinformatics dissertation testing whether the
+  biologically structured pathway component of a multimodal survival model contributes
+  beyond arbitrary grouping and dimensionality reduction of the same size, in 359
+  TCGA-BLCA patients.
+references:
+  - type: article
+    title: >-
+      ProtoPathway: biologically structured prototype-pathway fusion for multimodal
+      cancer survival prediction
+    authors:
+      - family-names: Gallagher-Syed
+        given-names: A.
+      - family-names: Pitzalis
+        given-names: C.
+      - family-names: Lewis
+        given-names: M. J.
+      - family-names: Barnes
+        given-names: M. R.
+      - family-names: Slabaugh
+        given-names: G.
+    year: 2026
+    doi: 10.48550/arXiv.2605.21454
+    notes: Unrefereed preprint.

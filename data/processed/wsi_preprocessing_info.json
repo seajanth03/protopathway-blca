@@ -1,0 +1,12 @@
+{
+  "dataset": "TCGA-BLCA",
+  "num_patients": 359,
+  "feature_dim": 1536,
+  "total_patches": 4929775,
+  "mean_patches_per_patient": 13731.963788300836,
+  "median_patches_per_patient": 12592.0,
+  "min_patches": 123,
+  "max_patches": 74654,
+  "feature_extractor": "UNI2-h",
+  "slide_type_filter": "DX"
+}

@@ -1,0 +1,3 @@
+space,label,knn_accuracy,chance,n_patients,dims,correction
+image,tissue source site (7 groups),0.8384,0.4568,359,128,none
+gene,tissue source site (7 groups),0.6435,0.4568,359,128,none

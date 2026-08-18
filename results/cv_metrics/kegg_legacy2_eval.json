@@ -1,0 +1,43 @@
+{
+  "n_folds": 5,
+  "mean_c_index": 0.6385781550945071,
+  "std_c_index": 0.09452921101964433,
+  "per_fold": {
+    "fold_0": {
+      "c_index": 0.5990220048899756,
+      "n_events": 28,
+      "n_censored": 42,
+      "event_rate": 0.4,
+      "n_patients": 70
+    },
+    "fold_1": {
+      "c_index": 0.7728119180633147,
+      "n_events": 38,
+      "n_censored": 34,
+      "event_rate": 0.5277777777777778,
+      "n_patients": 72
+    },
+    "fold_2": {
+      "c_index": 0.666069829901522,
+      "n_events": 27,
+      "n_censored": 48,
+      "event_rate": 0.36,
+      "n_patients": 75
+    },
+    "fold_3": {
+      "c_index": 0.48563218390804597,
+      "n_events": 35,
+      "n_censored": 36,
+      "event_rate": 0.49295774647887325,
+      "n_patients": 71
+    },
+    "fold_4": {
+      "c_index": 0.6693548387096774,
+      "n_events": 28,
+      "n_censored": 43,
+      "event_rate": 0.39436619718309857,
+      "n_patients": 71
+    }
+  },
+  "mean_event_rate": 0.43502034428795
+}

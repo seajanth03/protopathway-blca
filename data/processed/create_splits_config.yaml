@@ -1,0 +1,28 @@
+dataset: TCGA-BLCA
+paths:
+  base_data_dir: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/assets/raw_inputs
+  output_dir: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results_reactome
+  processed_dir: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results_reactome/processed/TCGA-BLCA
+input:
+  gene_expression: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results_reactome/processed/TCGA-BLCA/gene_expression.csv
+  wsi_patient_ids: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results/processed/TCGA-BLCA/wsi_patient_ids.csv
+  clinical_csv: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/assets/raw_inputs/TCGA-BLCA/TCGA-BLCA.csv
+output:
+  splits: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results_reactome/processed/TCGA-BLCA/endpoints/data_splits_pfi.pkl
+  labels: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results_reactome/processed/TCGA-BLCA/endpoints/labels_pfi.csv
+  shared_patient_ids: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results_reactome/processed/TCGA-BLCA/endpoints/shared_patient_ids_pfi.csv
+patient_id_col: case_id
+task: survival
+survival:
+  time_col: survival_months_pfi
+  event_col: censorship_pfi
+  num_bins: 4
+classification:
+  label_col: label
+splits:
+  use_predefined: true
+  predefined_dir: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/assets/raw_inputs/TCGA-BLCA/splits
+  generate:
+    test_fraction: 0.0
+    num_folds: 5
+    seed: 42

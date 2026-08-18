@@ -1,0 +1,15 @@
+resource,aggregation,c_index,sd_across_draws,n_draws,beats_n_random_draws
+random_sets,mean_z,0.593,0.0031,5,
+biocarta,mean_z,0.628,,,5/5
+kegg_medicus,mean_z,0.618,,,5/5
+reactome,mean_z,0.5944,,,3/5
+gobp,mean_z,0.6059,,,5/5
+hallmark,mean_z,0.5713,,,0/5
+c1_positional,mean_z,0.5234,,,0/5
+random_sets,pc1,0.6032,0.0141,5,
+biocarta,pc1,0.622,,,5/5
+kegg_medicus,pc1,0.6188,,,4/5
+reactome,pc1,0.6098,,,3/5
+gobp,pc1,0.5964,,,1/5
+hallmark,pc1,0.6074,,,3/5
+c1_positional,pc1,0.5577,,,0/5

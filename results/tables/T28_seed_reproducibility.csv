@@ -1,0 +1,3 @@
+contrast,arm_a_mean,arm_b_mean,difference,ci95_lo,ci95_hi,mde_80pct,p_paired,largest_fold_swing,folds_a,folds_b,note
+Reactome seed 43 - Reactome seed 42,0.6506,0.6554,-0.0048,-0.0379,+0.0284,0.0444,0.710,0.0728,0.6414;0.7424;0.6974;0.5201;0.6516,0.6373;0.7567;0.6634;0.5589;0.6605,"identical configuration, identical folds, seed only; prototype centroids cached from seed 42, so this is a lower bound on run-to-run variance"
+seed gap vs widest vocabulary gap,0.0048,0.0112,-0.0064,,,,,6.5x,,,the entire vocabulary spread lies inside the confidence interval for a change of seed alone

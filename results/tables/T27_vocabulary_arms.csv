@@ -1,0 +1,5 @@
+vocabulary,gene sets are,genes,pathways,edges,patience,C-index as run,C-index at patience 20
+BioCarta,curated pathways (independent collection),"1,017",289,"7,516",50,0.6565,0.6520
+Reactome + Hallmark,curated pathways (published reference),"4,574",662,"34,550",20,0.6554,0.6554
+C1 positional,cytobands (chromosomal position),"2,438",209,"4,876",50,0.6600,0.6600
+Random gene sets,arbitrary groupings (no biology),"4,995","1,689","70,478",20,0.6611,0.6611

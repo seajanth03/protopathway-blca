@@ -1,0 +1,5 @@
+test,pdcor,perm_p,n,n_perm,note
+"pdCor(gene,  outcome | image)",0.00491,0.1114,359,4999,"all patients, (time, event)"
+"pdCor(image, outcome | gene )",0.0353,0.0002,359,4999,"all patients, (time, event)"
+"pdCor(gene,  time | image) [events only]",-0.01311,0.9486,156,4999,censoring-free: the version that matters given T9
+"pdCor(image, time | gene ) [events only]",0.04706,0.0002,156,4999,censoring-free

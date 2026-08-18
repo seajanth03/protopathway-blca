@@ -1,0 +1,31 @@
+# Analysis and figures. Tested on Python 3.11 and 3.13.
+# Training also needs torch and torch-geometric; see analysis/requirements_py313.txt
+# for the pinned versions used on the training machine.
+
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+scikit-learn>=1.4
+scikit-survival>=0.22
+statsmodels>=0.14
+umap-learn>=0.5.5
+openpyxl>=3.1
+pyyaml>=6.0
+tqdm>=4.66
+pypdf>=4.0
+dcor>=0.6
+xgboost>=2.0
+omegaconf>=2.3
+h5py>=3.10
+
+# cohort_characteristics.py only: reads the consensusMIBC centroid file, which is an R
+# .RData object. Everything else it needs is in the standard library.
+pyreadr>=0.5
+
+# tools/apply_supervisor_feedback.py only
+python-docx>=1.1
+
+# analysis/pipeline_scripts (slide segmentation, tiling, feature extraction) also
+# need Pillow, openslide-python, tiatoolbox, timm and transformers; they run on the
+# training machine, not as part of rebuilding tables and figures.

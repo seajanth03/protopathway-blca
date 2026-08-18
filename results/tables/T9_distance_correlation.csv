@@ -1,0 +1,10 @@
+test,unbiased_dcor2,perm_p,n,note
+"image  vs (time, event)",0.03624,0.0002,359,
+"gene   vs (time, event)",0.00953,0.0214,359,
+image  vs time [events only],0.04593,0.0002,156,
+gene   vs time [events only],-0.00817,0.8186,156,
+"image  vs (time, event)  [uncorrected]",0.02316,0.0002,359,compare above
+"gene   vs (time, event)  [uncorrected]",0.00275,0.2098,359,compare above
+image  vs gene,0.12898,0.0002,359,how much the two branches share
+image  vs event indicator only,0.02679,0.0002,359,
+gene   vs event indicator only,0.01731,0.0012,359,

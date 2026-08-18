@@ -1,0 +1,47 @@
+# Large inputs and artefacts. None of these belong in version control; see data/README.md.
+*.svs
+*.ndpi
+*.h5
+*.pt
+!data/processed/bipartite_graph.pt
+*.pkl
+!data/processed/data_splits.pkl
+*.dcm
+*.gct
+*.gct.gz
+*.tar.gz
+*.bin
+*.ckpt
+checkpoints/
+wsi_raw/
+wsi_features_per_patient/
+attention_fold_*/
+
+# Licensed pathway definitions, fetch these yourself
+analysis/gmt/
+*.gmt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Superseded outputs and local logs
+_superseded/
+*.bak
+*.bak_*
+*.log
+# except the run records, which are part of the evidence trail
+!analysis/kegg_experiment/run.log
+!analysis/kegg_experiment/run_ablation.log
+!analysis/next_experiments/run_next.log

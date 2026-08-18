@@ -1,0 +1,8 @@
+representation,source_site,outcome,molecular_class,risk_tertile
+"Expression matrix, model-free",44.6,59.3,66.0,40.1
+Gene branch embedding,63.8,54.0,41.5,52.1
+"Gene branch, fold-corrected",64.1,55.7,39.6,49.9
+"Pooled patch features, model-free",78.8,52.9,37.9,61.6
+Image branch embedding,83.3,57.9,34.8,80.5
+"Image branch, fold-corrected",80.2,55.4,29.5,73.6
+Chance (majority class),45.7,56.5,29.0,33.4

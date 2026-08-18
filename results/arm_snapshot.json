@@ -1,0 +1,72 @@
+{
+  "source": "live training directories",
+  "generated": "2026-08-13",
+  "arms": {
+    "biocarta": [
+      0.6471067644661777,
+      0.7138423339540658,
+      0.6956132497761862,
+      0.5337643678160919,
+      0.6919354838709677
+    ],
+    "c1_positional": [
+      0.6642216788916055,
+      0.7268777157045313,
+      0.6893464637421666,
+      0.5589080459770115,
+      0.660483870967742
+    ],
+    "kegg_legacy": [
+      0.6340668296658517,
+      0.7330850403476101,
+      0.666069829901522,
+      0.5797413793103449,
+      0.6362903225806451
+    ],
+    "kegg_medicus": [
+      0.6634066829665851,
+      0.7591558038485413,
+      0.675022381378693,
+      0.5172413793103449,
+      0.6758064516129032
+    ],
+    "random_sets": [
+      0.6658516707416463,
+      0.750465549348231,
+      0.7126230975828111,
+      0.514367816091954,
+      0.6620967741935484
+    ],
+    "reactome": [
+      0.6373268133659332,
+      0.7566728739913098,
+      0.6633840644583706,
+      0.5589080459770115,
+      0.660483870967742
+    ],
+    "wsi_only": [
+      0.6145069274653626,
+      0.7001862197392924,
+      0.6732318710832588,
+      0.5474137931034483,
+      0.6758064516129032
+    ],
+    "s25_paper_geneonly": [
+      0.6177669111654441,
+      0.6008690254500311,
+      0.5076096687555953,
+      0.6677442528735632,
+      0.6092741935483871
+    ]
+  },
+  "run_directories": {
+    "biocarta": "C:\\Users\\gonli\\pp\\paper_config\\biocarta\\protopath_gene+wsi_TCGA-BLCA_cross_attention_P16_lr_gene0.0001_lr_wsi0.0001_l21e-05_dr_gene0.5_dr_fusion0.5_hd128_tau0.1_s42_20260809_205459",
+    "c1_positional": "C:\\Users\\gonli\\pp\\paper_config\\c1_positional\\protopath_gene+wsi_TCGA-BLCA_cross_attention_P16_lr_gene0.0001_lr_wsi0.0001_l21e-05_dr_gene0.5_dr_fusion0.5_hd128_tau0.1_s42_20260810_013229",
+    "kegg_legacy": "C:\\Users\\gonli\\pp\\paper_config\\kegg_legacy\\protopath_gene+wsi_TCGA-BLCA_cross_attention_P16_lr_gene0.0001_lr_wsi0.0001_l21e-05_dr_gene0.5_dr_fusion0.5_hd128_tau0.1_s42_20260811_162657",
+    "kegg_medicus": "C:\\Users\\gonli\\pp\\paper_config\\kegg_medicus\\protopath_gene+wsi_TCGA-BLCA_cross_attention_P16_lr_gene0.0001_lr_wsi0.0001_l21e-05_dr_gene0.5_dr_fusion0.5_hd128_tau0.1_s42_20260811_054514",
+    "random_sets": "C:\\Users\\gonli\\pp\\paper_config\\random_sets\\protopath_gene+wsi_TCGA-BLCA_cross_attention_P16_lr_gene0.0001_lr_wsi0.0001_l21e-05_dr_gene0.5_dr_fusion0.5_hd128_tau0.1_s42_20260810_092248",
+    "reactome": "C:\\Users\\gonli\\pp\\paper_config\\reactome\\protopath_gene+wsi_TCGA-BLCA_cross_attention_P16_lr_gene0.0001_lr_wsi0.0001_l21e-05_dr_gene0.5_dr_fusion0.5_hd128_tau0.1_s42_20260810_055157",
+    "wsi_only": "C:\\Users\\gonli\\pp\\paper_config\\wsi_only\\protopath_wsi_TCGA-BLCA_P16_lr_gene0.0001_lr_wsi0.0001_l21e-05_dr_gene0.5_dr_fusion0.5_hd128_tau0.1_s42_20260811_075154",
+    "s25_paper_geneonly": "C:\\Users\\gonli\\pp\\sweep\\s25_paper_geneonly\\protopath_gene_TCGA-BLCA_lr_gene0.0001_lr_wsi0.0001_l21e-05_dr_gene0.5_dr_fusion0.5_hd128_tau0.1_s42_20260809_171355"
+  }
+}

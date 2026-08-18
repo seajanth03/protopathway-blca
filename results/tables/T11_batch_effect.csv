@@ -1,0 +1,7 @@
+test,stat,perm_p,n,note
+gene embedding vs TSS,0.14882,0.0002,359,is the genomic branch reading site?
+image embedding vs TSS,0.3005,0.0002,359,comparison
+TSS vs censoring,0.02427,0.0002,359,does site predict who is censored?
+gene embedding vs censoring,0.01731,0.0012,359,the association from T9
+"pdCor(gene,  censoring | TSS)",0.01386,0.0052,359,~0 means site explains it
+"pdCor(image, censoring | TSS)",0.02045,0.0002,359,comparison

@@ -1,0 +1,21 @@
+dataset: TCGA-BLCA
+paths:
+  base_data_dir: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/wsi_raw
+  output_dir: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results
+input:
+  features_dir: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/wsi_raw
+  labels: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results/processed/TCGA-BLCA/labels.csv
+output:
+  dir: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results/processed/TCGA-BLCA/
+  figures_dir: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results/processed/TCGA-BLCA/figures/
+  generate_figures: true
+feature_extractor:
+  name: UNI2-h
+  dim: 1536
+parsing:
+  patient_id_expression: '''-''.join(filename.replace(''.h5'', '''').split(''-'')[:3])'
+  slide_type_filter: DX
+columns:
+  patient_id: case_id
+max_slides_per_patient: 2
+force_preprocess: false

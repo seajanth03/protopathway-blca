@@ -1,0 +1,42 @@
+group,variable,summary
+Patients,Total analysed,359
+Age at diagnosis (years),Median (IQR),68 (60 to 76)
+Age at diagnosis (years),Range,34 to 90
+Sex,Male,269 (74.9)
+Sex,Female,90 (25.1)
+Pathologic stage,Stage I,2 (0.6)
+Pathologic stage,Stage II,116 (32.3)
+Pathologic stage,Stage III,121 (33.7)
+Pathologic stage,Stage IV,118 (32.9)
+Pathologic stage,Not reported,2 (0.6)
+Pathologic T category,T0,1 (0.3)
+Pathologic T category,T1,3 (0.8)
+Pathologic T category,T2,109 (30.4)
+Pathologic T category,T3,169 (47.1)
+Pathologic T category,T4,51 (14.2)
+Pathologic T category,TX,1 (0.3)
+Pathologic T category,Not reported,25 (7.0)
+Pathologic N category,N0,207 (57.7)
+Pathologic N category,N1 to N3,113 (31.5)
+Pathologic N category,NX or not reported,39 (10.9)
+Histologic grade,High grade,337 (93.9)
+Histologic grade,Low grade,20 (5.6)
+Histologic grade,Not reported,2 (0.6)
+Consensus molecular class,LumP,114 (31.8)
+Consensus molecular class,LumNS,23 (6.4)
+Consensus molecular class,LumU,42 (11.7)
+Consensus molecular class,Stroma-rich,41 (11.4)
+Consensus molecular class,Ba/Sq,134 (37.3)
+Consensus molecular class,NE-like,5 (1.4)
+Neoadjuvant therapy,Yes,10 (2.8)
+Neoadjuvant therapy,No,349 (97.2)
+Endpoints,OS events,156 (43.5)
+Endpoints,DSS events,113 (31.5)
+Endpoints,PFI events,158 (44.0)
+Endpoints,OS median observed time (months),18.0
+Endpoints,"Median follow-up, reverse KM (months)",29.8
+Endpoints,"Follow-up among survivors, median (IQR) months",21.3 (13.3 to 47.1)
+Tissue source sites,Distinct sites,33
+Tissue source sites,"Patients per site, median (range)",5 (1 to 47)
+Tissue source sites,"Largest site, n (%)","FD, 47 (13.1)"
+Tissue source sites,Sites contributing fewer than 5 patients,"14 sites, 30 patients"

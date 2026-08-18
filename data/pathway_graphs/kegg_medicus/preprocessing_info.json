@@ -1,0 +1,24 @@
+{
+  "dataset": "TCGA-BLCA",
+  "original_patients": 360,
+  "original_genes": 4999,
+  "final_patients": 360,
+  "final_genes": 1566,
+  "final_pathways": 628,
+  "expression_filtering_enabled": false,
+  "variance_filtering_enabled": true,
+  "variance_keep_percentile": 100,
+  "reactome_base": "C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/assets/pathways/kegg_medicus/pathways_base_kegg_g3-200_j100.pkl",
+  "graph_statistics": {
+    "num_genes": 1566,
+    "num_pathways": 628,
+    "num_edges": 6248,
+    "mean_pathways_per_gene": 1.6602809429168701,
+    "median_pathways_per_gene": 1.0,
+    "max_pathways_per_gene": 31,
+    "genes_in_single_pathway": 350,
+    "mean_genes_per_pathway": 4.721337795257568,
+    "median_genes_per_pathway": 4.0,
+    "max_genes_per_pathway": 30
+  }
+}

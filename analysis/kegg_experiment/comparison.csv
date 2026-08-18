@@ -1,0 +1,8 @@
+arm,mean_c_index,se_c_index,folds,pathways,genes,edges
+reactome,0.6372,0.0399,0.6072;0.7567;0.6670;0.5115;0.6435,662,4574,17275
+kegg_medicus,0.6433,0.0392,0.6031;0.7542;0.6679;0.5194;0.6718,628,1566,6248
+kegg_legacy,0.6386,0.0473,0.5990;0.7728;0.6661;0.4856;0.6694,180,2564,7126
+
+delta_arm,mean_delta,se_delta,t_df4,verdict,per_fold_delta
+kegg_medicus,0.0061,0.0059,1.032,not significant (n=5),"-0.004, -0.002, +0.001, +0.008, +0.028"
+kegg_legacy,0.0014,0.0091,0.155,not significant (n=5),"-0.008, +0.016, -0.001, -0.026, +0.026"

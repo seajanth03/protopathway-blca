@@ -1,0 +1,31 @@
+dataset: TCGA-BLCA
+paths:
+  base_data_dir: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/assets/raw_inputs
+  output_dir: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results_kegg_medicus
+  generate_figures: true
+input:
+  expression: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/assets/raw_inputs/TCGA-BLCA/rna_clean.csv
+  reactome_base: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/assets/pathways/kegg_medicus/pathways_base_kegg_g3-200_j100.pkl
+  gtf: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/assets/raw_inputs/Reactome/Homo_sapiens.GRCh38.113.gtf
+output:
+  dir: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results_kegg_medicus/processed/TCGA-BLCA/
+  figures_dir: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results_kegg_medicus/processed/TCGA-BLCA/figures/
+  generate_figures: true
+expression_filtering:
+  enabled: false
+  min_expression: 1
+  min_proportion: 0.1
+  variance_proportion: 0.8
+  log_transform: true
+  center: true
+pathway_filtering:
+  min_genes_present: 2
+  variance_filter:
+    enabled: true
+    keep_percentile: 100
+visualization:
+  bipartite:
+    max_pathways: 30
+    max_genes_per_pathway: 15
+  hypergraph:
+    max_pathways: 60

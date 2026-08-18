@@ -1,0 +1,47 @@
+# create_splits config: PROGRESSION-FREE INTERVAL endpoint (TCGA-BLCA)
+#
+# NOTE: `python main.py preprocess splits` does NOT accept dotlist overrides (only the
+# `train` subparser defines an `overrides` argument). So the endpoint has to be changed
+# in a config FILE, which is what this is. Everything below is identical to the shipped
+# create_splits.yaml except survival.time_col / survival.event_col and the output paths.
+#
+# Run:  python main.py preprocess splits --config <this file>
+
+dataset: TCGA-BLCA
+
+paths:
+  base_data_dir: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/assets/raw_inputs
+  output_dir: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results_reactome
+  processed_dir: ${paths.output_dir}/processed/${dataset}
+
+input:
+  gene_expression: ${paths.processed_dir}/gene_expression.csv
+  wsi_patient_ids: C:/Users/gonli/OneDrive/Documents/Claude/Projects/Image/Seajanth_Image/new_analysis_2026/tcga/results/processed/TCGA-BLCA/wsi_patient_ids.csv
+  clinical_csv: ${paths.base_data_dir}/${dataset}/${dataset}.csv
+
+output:
+  splits: ${paths.processed_dir}/endpoints/data_splits_pfi.pkl
+  labels: ${paths.processed_dir}/endpoints/labels_pfi.csv
+  shared_patient_ids: ${paths.processed_dir}/endpoints/shared_patient_ids_pfi.csv
+
+patient_id_col: case_id
+
+task: survival
+
+survival:
+  time_col: survival_months_pfi   # <-- the only substantive change vs the OS run
+  event_col: censorship_pfi       # <-- 1 = censored, inverted to `event` by create_splits.py:296
+  num_bins: 4
+
+classification:
+  label_col: label
+
+splits:
+  # Predefined splits, so fold membership is byte-identical to the OS runs and the
+  # DSS result is paired fold-for-fold with the 0.637 baseline.
+  use_predefined: true
+  predefined_dir: ${paths.base_data_dir}/${dataset}/splits
+  generate:
+    test_fraction: 0.0
+    num_folds: 5
+    seed: 42
