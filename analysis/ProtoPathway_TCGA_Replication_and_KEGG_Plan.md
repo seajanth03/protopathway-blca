@@ -212,7 +212,7 @@ same procedure to the other four cohorts.
 - **Gene identifier drift.** A few KEGG symbols may not match TCGA expression symbols; the coverage
   filter handles it, but check `preprocessing_info.json` for how many genes/pathways survived versus
   the Reactome run, large attrition would distort the comparison.
-- **Beyond KEGG:** GO (BP/MF/CC) and cell-type deconvolution sets plug into the exact same script
+- **Beyond KEGG.** GO (BP/MF/CC) and cell-type deconvolution sets plug into the exact same script
   (any symbol GMT). GO-BP will produce a much larger, more granular graph, worth a later arm once
   KEGG is done.
 
